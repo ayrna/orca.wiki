@@ -20,6 +20,8 @@ We have some errors and limitations to improve:
 ## Basic tests for all the methods 
 
 This is mandatory to verify code correctness and ease within-versions and portability work (including Octave and Windows support).
+- Method level: parameter(s) + dataset + expected performance 
+- Script level: scripts with CV parameter(s) + dataset + expected performance 
 
 ## Portability
 
