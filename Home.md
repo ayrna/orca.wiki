@@ -25,8 +25,8 @@ This is mandatory to verify code correctness and ease within-versions and portab
 
 Portability affects to: 
 - [Matlab's versions](https://github.com/ayrna/orca/issues/5)
-- Octave Support
 - Windows support
+- Octave Support
 
 ## Add methods
 
