@@ -15,6 +15,7 @@ We have some errors and limitations to improve:
 
 - [ Handling folds execution failure #8 ] (https://github.com/ayrna/orca/issues/8)
 - [ Parameters processing can confuse parameters with similar name #7 ](https://github.com/ayrna/orca/issues/7)
+- Errors with highly imbalanced datasets, see [Issue #9](https://github.com/ayrna/orca/issues/9)
 
 ## Basic tests for all the methods 
 
@@ -23,6 +24,11 @@ This is mandatory to verify code correctness and ease within-versions and portab
 ## Portability
 
 Portability affects to: 
-- Matlab's versions
+- [Matlab's versions](https://github.com/ayrna/orca/issues/5)
 - Octave Support
 - Windows support
+
+## Add methods
+
+- There are some pending methods to include, although some of them can be hard to include here (https://github.com/ayrna/orca/issues/2)
+- We have many proposals done in different papers that can be included to ease algorithms usability. 
