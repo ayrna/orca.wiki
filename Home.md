@@ -34,3 +34,11 @@ Portability affects to:
 
 - There are some pending methods to include, although some of them can be hard to include here (https://github.com/ayrna/orca/issues/2)
 - We have many proposals done in different papers that can be included to ease algorithms usability. 
+
+## Code quality
+
+- We have some methods that have to be divided in several methods to simplify the code (an example is experiments post-processing steps)
+- Matlab has a coding guide that we may follow:
+  - https://blogs.mathworks.com/loren/2011/02/10/book-review-the-elements-of-matlab-style/
+  - https://es.mathworks.com/matlabcentral/newsreader/view_thread/15500
+  - https://blogs.mathworks.com/pick/2011/01/14/good-matlab-coding-practices/
