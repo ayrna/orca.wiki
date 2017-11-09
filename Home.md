@@ -1,6 +1,6 @@
-Welcome to the orca wiki!
+Roadmap TODO and Roadmap DONE
 
-# Roadmap
+# Roadmap TODO
 
 ## API homogenization 
 
@@ -16,12 +16,6 @@ We have some errors and limitations to improve:
 - [ Handling folds execution failure #8 ] (https://github.com/ayrna/orca/issues/8)
 - [ Parameters processing can confuse parameters with similar name #7 ](https://github.com/ayrna/orca/issues/7)
 - Errors with highly imbalanced datasets, see [Issue #9](https://github.com/ayrna/orca/issues/9)
-
-## Basic tests for all the methods 
-
-This is mandatory to verify code correctness and ease within-versions and portability work (including Octave and Windows support).
-- Method level: parameter(s) + dataset + expected performance 
-- Script level: scripts with CV parameter(s) + dataset + expected performance 
 
 ## Portability
 
@@ -42,3 +36,11 @@ Portability affects to:
   - https://blogs.mathworks.com/loren/2011/02/10/book-review-the-elements-of-matlab-style/
   - https://es.mathworks.com/matlabcentral/newsreader/view_thread/15500
   - https://blogs.mathworks.com/pick/2011/01/14/good-matlab-coding-practices/
+
+# Roadmap DONE
+
+## Basic tests for all the methods 
+
+This is mandatory to verify code correctness and ease within-versions and portability work (including Octave and Windows support).
+- Method level: parameter(s) + dataset + expected performance 
+- Script level: scripts with CV parameter(s) + dataset + expected performance 
