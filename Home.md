@@ -1,6 +1,12 @@
 Roadmap TODO and Roadmap DONE
 
-# Roadmap TODO
+# Roadmap
+
+## Basic tests for all the methods (DONE)
+
+This is mandatory to verify code correctness and ease within-versions and portability work (including Octave and Windows support).
+- Method level: parameter(s) + dataset + expected performance 
+- Script level: scripts with CV parameter(s) + dataset + expected performance 
 
 ## API homogenization 
 
@@ -20,7 +26,7 @@ We have some errors and limitations to improve:
 ## Portability
 
 Portability affects to: 
-- [Matlab's versions](https://github.com/ayrna/orca/issues/5)
+- [Matlab's versions](https://github.com/ayrna/orca/issues/5) (DONE)
 - Windows support
 - Octave Support
 
@@ -36,11 +42,3 @@ Portability affects to:
   - https://blogs.mathworks.com/loren/2011/02/10/book-review-the-elements-of-matlab-style/
   - https://es.mathworks.com/matlabcentral/newsreader/view_thread/15500
   - https://blogs.mathworks.com/pick/2011/01/14/good-matlab-coding-practices/
-
-# Roadmap DONE
-
-## Basic tests for all the methods 
-
-This is mandatory to verify code correctness and ease within-versions and portability work (including Octave and Windows support).
-- Method level: parameter(s) + dataset + expected performance 
-- Script level: scripts with CV parameter(s) + dataset + expected performance 
