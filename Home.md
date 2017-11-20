@@ -34,6 +34,10 @@ We have some errors and limitations to improve:
 - Add k-fold and hold-out experimental designs provided a dataset name
 - Perform experiments in all the datasets of a folder
 
+## Website
+
+- Website with instalation, tutorials (scripts, code example), references...
+
 ## API homogenization 
 
 We need to standardize several aspects of methods (https://github.com/ayrna/orca/issues/6)
