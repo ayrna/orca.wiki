@@ -23,13 +23,13 @@ We have some errors and limitations to improve:
 - [ Parameters processing can confuse parameters with similar name #7 ](https://github.com/ayrna/orca/issues/7)
 - Errors with highly imbalanced datasets, see [Issue #9](https://github.com/ayrna/orca/issues/9)
 
-## Portability (PARTIALLY DONE)
+## Portability (DONE)
 
 Tested platforms: 
 - [Matlab's versions](https://github.com/ayrna/orca/issues/5) (DONE)
 - Windows support
   - Tested on Windows 10: Matlab 2017b and Octave 4.2
-  - Windows 8.1: Matlab 2017b and Octave 4.2
+  - Windows 8.1: Matlab 2016b and Octave 4.2
 - Linux support:
   - Tested on Linux Mint/Ubuntu 17.1: Matlab 2009a, 2013b, 2016b, 2017b and Octave 4.0
   - Tested on Debian 7: Matlab 2009a
