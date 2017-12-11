@@ -20,37 +20,35 @@ Tested platforms:
   - Tested on Linux Mint/Ubuntu 17.1: Matlab 2009a, 2013b, 2016b, 2017b and Octave 4.0
   - Tested on Debian 7: Matlab 2009a
 
-## Known errors and limitations
+## Known errors and limitations (DONE)
 
 We have some errors and limitations to improve: 
 
-- [ Handling folds execution failure #8 ] (https://github.com/ayrna/orca/issues/8)
-- [ Parameters processing can confuse parameters with similar name #7 ](https://github.com/ayrna/orca/issues/7)
-- Errors with highly imbalanced datasets, see [Issue #9](https://github.com/ayrna/orca/issues/9)
+- [ Handling folds execution failure #8 ] (https://github.com/ayrna/orca/issues/8) (DONE)
+- [ Parameters processing can confuse parameters with similar name #7 ](https://github.com/ayrna/orca/issues/7) (DONE)
+- Errors with highly imbalanced datasets, see [Issue #9](https://github.com/ayrna/orca/issues/9) (DONE)
 
 ## Datasets and experimental design functionallity
 
-- Add datasets loading tools
-- Add k-fold and hold-out experimental designs provided a dataset name
-- Perform experiments in all the datasets of a folder
+- Add datasets loading tools (TODO?)
+- Add k-fold and hold-out experimental designs provided a dataset name (TODO?)
+- Perform experiments in all the datasets of a folder (DONE)
 
-## Website
+## Website (PARTIALLY DONE)
 
-- Website with instalation, tutorials (scripts, code example), references...
+- Instalation and quick instalation (DONE)
+- Tutorials:
+  - scripts (DONE)
+  - code example (DONE)
+  - how to add a method or a metric (TODO)
 
-## API homogenization 
+## API homogenization (DONE)
 
 We need to standardize several aspects of methods (https://github.com/ayrna/orca/issues/6)
 - Define common 'abstract' interface for all the methods, including functions that are not used in the experimenter but can be used externally (for instance train/test methods). 
 - Code documentation, indentation, variable naming convention...
-- Evaluate switch vs. functions as parameters
 
-## Add methods
-
-- There are some pending methods to include, although some of them can be hard to include here (https://github.com/ayrna/orca/issues/2)
-- We have many proposals done in different papers that can be included to ease algorithms usability. 
-
-## Code quality
+## Code quality (DONE)
 
 - We have some methods that have to be divided in several methods to simplify the code (an example is experiments post-processing steps)
 - Matlab has a coding guide that we may follow:
