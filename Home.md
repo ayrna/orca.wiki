@@ -2,11 +2,11 @@ Roadmap TODO and Roadmap DONE
 
 # Roadmap
 
-## Basic tests for all the methods (DONE)
+## Basic tests for all the methods (PARTIALLY DONE)
 
 This is mandatory to verify code correctness and ease within-versions and portability work (including Octave and Windows support).
 - Method level: parameter(s) + dataset + expected performance 
-- Script level: scripts with CV parameter(s) + dataset + expected performance 
+- Script level: scripts with CV parameter(s) + dataset + expected performance (TODO performance reference)
 
 
 ## Portability (DONE)
