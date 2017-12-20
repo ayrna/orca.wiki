@@ -55,3 +55,7 @@ We need to standardize several aspects of methods (https://github.com/ayrna/orca
   - https://blogs.mathworks.com/loren/2011/02/10/book-review-the-elements-of-matlab-style/
   - https://es.mathworks.com/matlabcentral/newsreader/view_thread/15500
   - https://blogs.mathworks.com/pick/2011/01/14/good-matlab-coding-practices/
+
+## Tools
+
+ - Create a tool to generate data partitions for ORCA from a single file. 
